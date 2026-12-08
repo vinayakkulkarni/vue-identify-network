@@ -60,8 +60,8 @@
     "sass": "^1.108.2",
     "typescript": "^6.0.3",
     "unplugin-vue": "^8.0.1",
-    "vite-plus": "^1.8.0",
-    "vue-tsc": "^3.3.14"
+    "vite-plus": "^1.9.0",
+    "vue-tsc": "^3.4.0"
   },
   "peerDependencies": {
     "vue": "^3.4.31"
