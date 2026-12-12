@@ -1,8 +1,5 @@
 packages:
   - 'example'
 
-strictDepBuilds: false
-ignoredBuiltDependencies:
-  - '@parcel/watcher'
 allowBuilds:
-  '@parcel/watcher': set this to true or false
+  '@parcel/watcher': true

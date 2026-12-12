@@ -9,17 +9,17 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "v-github-icon": "^3.3.0",
-    "vue": "^3.5.34",
-    "vue-identify-network": "link:.."
+    "v-github-icon": "^3.4.1",
+    "vue": "^3.5.47",
+    "vue-identify-network": "workspace:*"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
-    "@vitejs/plugin-vue": "^6.0.11",
-    "sass": "^1.108.2",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "sass": "^1.109.0",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
-    "vite": "^8.4.0",
-    "vue-tsc": "^3.3.14"
+    "vite": "^8.4.2",
+    "vue-tsc": "^3.4.1"
   }
 }

@@ -3,8 +3,11 @@ updates:
   - package-ecosystem: npm
     versioning-strategy: increase
     directory: '/'
-    # TypeScript 7 is held: vue-tsc and vp pack need the TypeScript 7.1
-    # API. Remove this ignore when both support TypeScript 7.
+    # TypeScript 7 is held: 7.0.2 is the latest release but ships no JS
+    # compiler API, so vue-tsc cannot run on it and vp pack refuses it
+    # ("TypeScript 7.0 is not supported when using Vue"). Held at the latest
+    # 6.x (6.0.3). Source: https://www.npmjs.com/package/typescript?activeTab=versions
+    # Remove this ignore when vue-tsc and vp pack support TypeScript 7.
     ignore:
       - dependency-name: typescript
         versions: ['>=7']

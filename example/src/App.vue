@@ -71,7 +71,7 @@
 </template>
 
 <style scoped>
-  @import 'v-github-icon/dist/v-github-icon.css';
+  @import 'v-github-icon/dist/index.css';
   @import url('https://fonts.googleapis.com/css?family=IBM+Plex+Sans');
   * {
     box-sizing: border-box;
