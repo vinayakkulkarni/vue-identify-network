@@ -15,11 +15,11 @@
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
-    "@vitejs/plugin-vue": "^6.1.1",
+    "@vitejs/plugin-vue": "^6.1.2",
     "sass": "^1.109.0",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
-    "vite": "^8.4.2",
-    "vue-tsc": "^3.4.1"
+    "vite": "^8.4.4",
+    "vue-tsc": "^3.4.4"
   }
 }
